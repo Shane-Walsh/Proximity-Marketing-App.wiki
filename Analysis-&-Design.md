@@ -1,10 +1,10 @@
 # **Proximity Marketing Application**
 
-**Analysis and Design Document** 
+## Analysis and Design Document 
 
 BSc (HONS) in Software Systems Development - Final Year Project  
 
-![image_0](https://user-images.githubusercontent.com/20372577/45931878-26047680-bf6c-11e8-90a3-634087b507cf.jpg) 
+<img src="https://user-images.githubusercontent.com/20372577/45931878-26047680-bf6c-11e8-90a3-634087b507cf.jpg" height="700" width="1000"> 
 
 [[TOC]]
 
@@ -38,7 +38,7 @@ From reading this document, it is hoped a clear understanding of the development
 
 This section will outline a description of the Proximity Marketing App (PMA), the inspiration behind the idea, along with the project scope, target audience and user stories.
 
-# 2.1 Description
+### 2.1 Description
 
 Using Bluetooth Low Energy (BLE) beacon technology, it is the intention of this project to design and develop a progressive web application that instantly provides shoppers with relevant information about products they’re physically looking at - straight to their mobile device. This app will also allow users to review and compare products and take advantage of special offers through digital discount vouchers.
 
@@ -46,24 +46,28 @@ Combining the in-store experience, where you can pick up, touch and get the feel
 
 82% of smartphone users say they consult their phones on purchases they’re about to make in-store, making it vital for companies to identify and engage the consumer at the right time and in the right way. (NOTE:  https://www.unacast.com/post/proximity-marketing-what-how-why) 
 
-![image_1](https://user-images.githubusercontent.com/20372577/45931952-80ea9d80-bf6d-11e8-81f4-2babd60729ff.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45931952-80ea9d80-bf6d-11e8-81f4-2babd60729ff.png">
+</p> 
 
+<p align="center">
 Fig 1. Beacon system overview
+</p>
 
 Take this typical scenario: A customer walks into a store and heads directly to a pair of shoes. Standing in front of the shoes she receives a browser notification on her smartphone. She clicks the link, upon which the PMA provides her with product info, reviews, special offers and a price comparison with similar products. 
 
 Customers increasingly expect to be pushed the right content at the right time based on the context, compared to the tedious process of diving into the phone to pull content out manually. (NOTE:  Ibid. ) The PMA intends to deliver information that is timely, relevant and personal. 
 
-## 2.2 Inspiration
+### 2.2 Inspiration
 
 While visiting Amsterdam, I was very interested to find out the efforts made by local authorities to transform the capital into a smart city. It was recommended that I take a stroll down the ‘Beacon Mile’ for a real-time demonstration of innovation and smart city solutions. A route of up to 2km between Amsterdam’s central station and the marina, the Beacon Mile is a public network of Bluetooth beacons offering digital tourist routes, public way findings and hyper local points of interest. From this, I got the idea to adapt beacon technology for the retail industry.  
 
-## 2.3 Scope
+### 2.3 Scope
 
 The following table outlines the intended feature set of the PMA. 
 
 **Feature Set Table**
-
+<p align="center">
 <table>
   <tr>
     <td>REF</td>
@@ -91,15 +95,15 @@ The following table outlines the intended feature set of the PMA.
     <td>Collect user data for brand owners</td>
   </tr>
 </table>
-
+</p>
 
 Fig 2. Feature Set Table
 
-## 2.4 Target Audience 
+### 2.4 Target Audience 
 
 The target audience for this application are retail customers that like to make an informed decision using their smartphone before purchasing an in-store product.  Location-based marketing is fast changing the way customers interact with brands around them. A 2014 consumer study conducted by beacon technology platform Swirl found that over 70% of shoppers who received beacon-triggered content and offers on their smartphone said it increased their likelihood to make a purchase during a store visit. More than 60% of respondents said they’d do more holiday shopping at brick-and-mortar stores that delivered mobile content and offers while they shopped, and 61% of people said they’d simply visit a store more often if they offered beacon marketing campaigns. (NOTE:  https://www.shopify.com/retail/the-ultimate-guide-to-using-beacon-technology-for-retail-stores) Figures like these would suggest customers are very receptive to the idea of brand owners pushing them content as long as it’s timely and relevant. In other words, modern shoppers enjoy customized experiences and personalized recommendations and fit into the target audience for this application. 
 
-## 2.5 User Stories
+### 2.5 User Stories
 
 **Persona 1:**
 
@@ -181,7 +185,7 @@ Fig 6. Persona 4
 
 This section will outline the feasibility of this project with regards to the current market and also look at market competitors along with the PMA’s unique selling points. 
 
- 3.1 Market
+### 3.1 Market
 
 At the beginning of 2015, about 33% of the world wide web traffic came from mobile devices. Halfway through 2017, that number has risen to 52%. Half the world is accessing the web through their phones. (NOTE:  Domes, Scott ‘Insider Guide to Progressive Web Apps’, Web Designer, issue 266  p. 67  ) Given our primary target audience, shoppers with smartphones, this is a huge potential market. 
 
@@ -199,7 +203,7 @@ PMA intends to take a different approach by pushing Eddystone-URL browser notifi
 
 Fig. 7 Global consumer app usage
 
-# 3.2 Commercial  
+### 3.2 Commercial  
 
 In 5 years, over 70% of retail companies will use beacons. (NOTE:  https://www.onyxbeacon.com/7-major-trends-for-ble-beacons-in-2016/) With customers reluctant to download brand specific apps, beacon push notifications is certainly one solution. Speaking at a retail conference in Boston USA, veteran business journalist * *Deena M. Amato-McCoy comments that: 
 
@@ -207,7 +211,7 @@ In 5 years, over 70% of retail companies will use beacons. (NOTE:  https://www.o
 
 According to a Business Insider Intelligence report, a total of 4.5 million beacons are forecasted to be active in the U.S. by 2018. With such confidence for this technology in the business world, it would suggest to me that the PMA can be a commercial success.
 
-3.3 Competitors 
+### 3.3 Competitors 
 
 There are two major competitors in this market:
 
@@ -231,7 +235,7 @@ Competitor’s target audience:
 
 * Dealerships 
 
-# 3.4 Unique Selling Points 
+### 3.4 Unique Selling Points 
 
 Having investigated competitors in the proximity beacon market, two unique selling points have been identified for the PMA. 
 
@@ -241,11 +245,11 @@ Having investigated competitors in the proximity beacon market, two unique selli
 
 While competitors target customers using voucher redemption systems and are more focused towards marketing campaigns, it is the intention of the PMA to offer the user extended functionality in the form of a product review and price comparison feature as outlined in the above Feature Set table: FS-001 & FS-002. 
 
-# 3.5 Technical Feasibility 
+### 3.5 Technical Feasibility 
 
 From analysis and research, it has been found that this project is indeed technically feasible. The proposed technologies for this project have been used to develop similar type applications in the recent past, giving the developer a positive indication that all technologies mentioned harmonise and function well together. A prototype will be developed to demonstrate the application’s performance.  
 
-# 3.6 Risk Assessment 
+### 3.6 Risk Assessment 
 
 While there is always a certain degree of risk associated with software projects, it is hoped that a combination of strong design, in-depth analysis and a suitable methodology can counteract any potential development pitfalls. 
 
@@ -253,7 +257,7 @@ While there is always a certain degree of risk associated with software projects
 
 This section will outline *what* technology will be used to develop the Proximity Marketing App and a justification for their usage - which will include looking at alternative technologies. 
 
-## 4.1 Hardware
+### 4.1 Hardware
 
 **Bluetooth Beacons**
 
@@ -269,7 +273,7 @@ BLE vendors are many and varied, however Kontakt support both iBeacon and Eddyst
 
 A more detailed description of Bluetooth beacons and how they will work in the context of the PMA will be given later in the Component Design section. 
 
-4.2 Software
+### 4.2 Software
 
 **React.js** 
 
@@ -375,7 +379,7 @@ Why use Voucherify?
 
 * API integration.  
 
-# 4.3 Methodology - Agile SCRUM
+### 4.3 Methodology - Agile SCRUM
 
 For this project an Agile SCRUM approach will be applied towards development and design. Scrum is a subset of Agile and is generally geared towards development teams with no less than 5 or 6 members. As this is an individual project, it is the intention of the developer to extract the most relevant and appropriate components of SCRUM and apply them to the development process. After considering other methodologies such as the Waterfall model, it was decided that agile development methods are best suited to this project. (NOTE:  For further discussion on agile application & alternative methodologies see appendix A)
 
