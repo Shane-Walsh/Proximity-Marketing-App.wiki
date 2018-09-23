@@ -1,29 +1,10 @@
-**Proximity Marketing Application**
+# **Proximity Marketing Application**
 
-Analysis and Design Document 
+**Analysis and Design Document** 
 
-BSc (HONS) in Software Systems Development  
+BSc (HONS) in Software Systems Development - Final Year Project  
 
-![image alt text](image_0.jpg)
-
-
-Proximity Marketing App: 
-
-Analysis & Design
-
-07.12.2017
-
-**─**
-
-Shane Walsh
-
-20079607
-
-Software Systems Development
-
-Final Year Project - WIT
-
-Table of Contents 
+![image_0](https://user-images.githubusercontent.com/20372577/45931878-26047680-bf6c-11e8-90a3-634087b507cf.jpg) 
 
 [[TOC]]
 
@@ -47,17 +28,15 @@ From reading this document, it is hoped a clear understanding of the development
 
 * **UX Design:** Wireframes, Mockups
 
-* **Schedule: **Timeline
+* **Schedule:** Timeline
 
-* **References **
+* **References**
 
 * **Appendices**
-
-The intention of this project is to develop a progressive proximity marketing web application. A detailed explanation of the development process is outlined in the subsequent sections.   
-
+  
 # 2. Project
 
-# This section will outline a description of the Proximity Marketing App (PMA), the inspiration behind the idea, along with the project scope, target audience and user stories.
+This section will outline a description of the Proximity Marketing App (PMA), the inspiration behind the idea, along with the project scope, target audience and user stories.
 
 # 2.1 Description
 
@@ -67,7 +46,7 @@ Combining the in-store experience, where you can pick up, touch and get the feel
 
 82% of smartphone users say they consult their phones on purchases they’re about to make in-store, making it vital for companies to identify and engage the consumer at the right time and in the right way. (NOTE:  https://www.unacast.com/post/proximity-marketing-what-how-why) 
 
-![image alt text](image_1.png)
+![image_1](https://user-images.githubusercontent.com/20372577/45931952-80ea9d80-bf6d-11e8-81f4-2babd60729ff.png)
 
 Fig 1. Beacon system overview
 
@@ -216,7 +195,7 @@ It is true that shoppers are increasingly moving toward their mobile devices for
 
 PMA intends to take a different approach by pushing Eddystone-URL browser notifications directly to the customer’s phone, giving the user exposure to the app without a need for installation. 
 
-![image alt text](image_2.png) 
+![image_2](https://user-images.githubusercontent.com/20372577/45931990-eb034280-bf6d-11e8-90cb-5f3878ad01bc.png) 
 
 Fig. 7 Global consumer app usage
 
@@ -278,7 +257,7 @@ This section will outline *what* technology will be used to develop the Proximit
 
 **Bluetooth Beacons**
 
-![image alt text](image_3.jpg)
+![image_3](https://user-images.githubusercontent.com/20372577/45932005-1f76fe80-bf6e-11e8-8519-85d637d37f0e.jpg)
 
 Fig 8. Kontakt beacon
 
@@ -300,7 +279,7 @@ Why use React?
 
 The main purpose of React is to be fast, scalable and relatively easy to learn given prior knowledge of JavaScript ES6. As a student developer, it is my intention to broaden my horizons regarding front-end development frameworks. Having experience using Angular I wish to expand that knowledge base and use React for this project  in order to add another ‘bow to my string’ so to speak. (NOTE:  See Section 5 for a more detailed discussion on React.js. )  
 
-![image alt text](image_4.jpg)
+![image_4](https://user-images.githubusercontent.com/20372577/45932010-3d446380-bf6e-11e8-8db4-51bb5574dcbc.jpg)
 
 Fig.9 Github stats: front-end frameworks
 
@@ -318,7 +297,7 @@ Benefits of using React include:
 
 Stack-overflow illustrates the rapid growth and decline of other web frameworks over the last few years in the graph below. 
 
-![image alt text](image_5.png)
+![image_5](https://user-images.githubusercontent.com/20372577/45932029-56e5ab00-bf6e-11e8-80d9-d5da209515db.png)
 
 Fig. 10 Web UI Frameworks 
 
@@ -406,7 +385,7 @@ This section gives a high level overview of the PMA system and its interconnecte
 
 5.1 Systems Overview Diagram
 
-![image alt text](image_6.png)
+![image_6](https://user-images.githubusercontent.com/20372577/45932038-7ed50e80-bf6e-11e8-9ee5-573431b68777.png)
 
 Fig. 11 Systems Overview Diagram
 
@@ -466,13 +445,13 @@ Below a flow chart illustrates the steps a user takes using the PMA - followed b
 
 5.3 Flow Chart
 
-![image alt text](image_7.png)
+![image_7](https://user-images.githubusercontent.com/20372577/45932110-9eb90200-bf6f-11e8-8a09-8332a8f989d5.png)
 
 Fig. 12 User Flow Chart
 
 # 5.4 Sequence Diagram: User Authentication 
 
-![image alt text](image_8.png)
+![image_8](https://user-images.githubusercontent.com/20372577/45932121-b6908600-bf6f-11e8-877f-52ecebf0cb46.png)
 
 Fig. 13 User Authentication Sequence Diagram
 
@@ -482,7 +461,7 @@ Flux
 
 Flux is an architecture developed by Facebook as a solution to problems encountered using the traditional MVC design pattern. As the PMA will use React.js to render the front-end presentation layer, Flux will be employed to complement React by using a unidirectional data flow design pattern. 
 
-![image alt text](image_9.png)
+![image_9](https://user-images.githubusercontent.com/20372577/45932209-e2603b80-bf70-11e8-8e74-d02b5cf927a1.png)
 
 Fig. 14 User Authentication Sequence
 
@@ -498,7 +477,7 @@ Fig. 14 User Authentication Sequence
 
 This section gives a detailed account of all the technologies that will be used to create the PMA and how they will work together to deliver a high value application. 
 
-![image alt text](image_10.png)
+![image_10](https://user-images.githubusercontent.com/20372577/45932214-f73ccf00-bf70-11e8-858d-b1eac17e384e.png)
 
 Fig. 15 Component Overview Diagram
 
@@ -520,7 +499,7 @@ The Eddystone protocol can transmit 3 different frame-types:
 
 * Eddystone-TML (Telemetry: data from sensors)
 
-![image alt text](image_11.png)
+![image_11](https://user-images.githubusercontent.com/20372577/45932217-14719d80-bf71-11e8-838a-274db1f39f36.png)
 
 Fig. 16 User Authentication Sequence
 
@@ -528,7 +507,7 @@ Important for this project is the Eddystone-URL which allows for a specific appl
 
 Attached to the URL will be a unique ID, as show above in Fig. 16. This UID tells us what beacon to look for on our servers and which product is associated with that particular beacon. 
 
-![image alt text](image_12.png)
+![image_12](https://user-images.githubusercontent.com/20372577/45932224-27846d80-bf71-11e8-9642-ec7c5bfea9b9.png)
 
 Fig. 17 Beacon Schema UID and Product relationship
 
@@ -546,7 +525,7 @@ Nearby uses low-power Bluetooth to detect broadcasts around a mobile device. Use
 
 6.3 PMA Architecture Overview
 
-![image alt text](image_13.png)
+![image_13](https://user-images.githubusercontent.com/20372577/45932288-d163fa00-bf71-11e8-86d4-d0f023267d6d.png)
 
 Fig. 18 Architecture Overview
 
@@ -558,7 +537,7 @@ It is important to keep in mind that this web application will be predominantly 
 
 **React.js**
 
- ![image alt text](image_14.png)
+![image_14](https://user-images.githubusercontent.com/20372577/45932298-0708e300-bf72-11e8-814d-8e3755601e8c.png)
 
 Fig. 19 React Client Side Virtual DOM
 
@@ -574,7 +553,7 @@ React follows a 3 step process that will handle our application’s view layer -
 
 This process will help render the PMA front-end quickly because the entire actual DOM is not re-rendered every time there is a minor change in the UI. 
 
-![image alt text](image_15.png)
+![image_15](https://user-images.githubusercontent.com/20372577/45932318-33bcfa80-bf72-11e8-9cb4-6e39d132e34d.png)
 
 Fig. 20 Server Side Framework
 
@@ -586,13 +565,13 @@ The diagrams below illustrate the voucher redemption process in UML format.
 
 **Redeem Voucher Use Case Diagram**
 
-![image alt text](image_16.png)
+![image_16](https://user-images.githubusercontent.com/20372577/45932326-4f280580-bf72-11e8-85e3-98a562d4210e.png)
 
 Fig. 21 Redeem Voucher Use Case Diagram
 
 **Redeem Voucher Sequence Diagram**
 
-![image alt text](image_17.png)
+![image_17](https://user-images.githubusercontent.com/20372577/45932335-6830b680-bf72-11e8-885e-720c3226f34e.png)
 
 Fig. 22 Redeem Voucher Sequence Diagram
 
@@ -600,7 +579,7 @@ How will vouchers work in the context of the PMA?
 
 Vouchers will be assigned to products based on a loyalty system. If a registered user interacts with a product via the PMA on more than 5 occasions, the voucher will be issued as a reward and as an incentive to make the purchase. The PMA will keep track of the amount of times a user interacts with a product using a visit_counter variable (see below) and automatically trigger the voucher allocation when the count is greater than 5. 
 
-![image alt text](image_18.png)
+![image_18](https://user-images.githubusercontent.com/20372577/45932347-8a2a3900-bf72-11e8-8bdb-331caa42799a.png)
 
 Fig. 23 visit_counter in User Schema
 
@@ -815,7 +794,7 @@ This section outlines the data types, objects and structures required to handle 
 
 # 7. 1 Data Type Tables
 
-Beacon_Object
+*Beacon_Object*
 
 <table>
   <tr>
@@ -875,7 +854,7 @@ Beacon_Object
 </table>
 
 
-Product_Object
+*Product_Object*
 
 <table>
   <tr>
@@ -929,7 +908,7 @@ Product_Object
 </table>
 
 
-# Voucher_Object
+*Voucher_Object*
 
 <table>
   <tr>
@@ -959,7 +938,7 @@ Product_Object
 </table>
 
 
-# Order_Object
+*Order_Object*
 
 <table>
   <tr>
@@ -1013,7 +992,7 @@ Product_Object
 </table>
 
 
-# User_Object
+*User_Object*
 
 <table>
   <tr>
@@ -1071,7 +1050,7 @@ Fig. 24 Data Type Table
 
 # 7.2 Class Diagram and Entity Relationship
 
-![image alt text](image_19.png)
+![image_19](https://user-images.githubusercontent.com/20372577/45932370-f5740b00-bf72-11e8-9fb9-9b8940f1b0f2.png)
 
 Fig. 25 Class Diagram + Entity Relationship
 
@@ -1081,31 +1060,31 @@ The following are a list of schemas that define the structure of the objects to 
 
 Beacon_object 
 
-![image alt text](image_20.png)
+![image_20](https://user-images.githubusercontent.com/20372577/45932377-19375100-bf73-11e8-9a23-cddd4e70344a.png)
 
 Fig. 26 Beacon Schema
 
 Product_object 
 
-![image alt text](image_21.png)
+![image_21](https://user-images.githubusercontent.com/20372577/45932385-32400200-bf73-11e8-9cd2-0b1326407874.png)
 
 Fig. 27 Product Schema
 
 Voucher_object
 
-![image alt text](image_22.png)
+![image_22](https://user-images.githubusercontent.com/20372577/45932393-4c79e000-bf73-11e8-93be-56d9faa4d7f5.png)
 
 Fig. 28 Voucher Schema
 
 Order_object
 
-![image alt text](image_23.png)
+![image_23](https://user-images.githubusercontent.com/20372577/45932397-60254680-bf73-11e8-9448-2329b3d742af.png)
 
 Fig. 29 Order Schema
 
 User_object
 
-![image alt text](image_24.png)
+![image_24](https://user-images.githubusercontent.com/20372577/45932400-7c28e800-bf73-11e8-8e9c-f083b08c4224.png)
 
 Fig. 30 User Schema
 
@@ -1115,31 +1094,31 @@ This section will illustrate the human interface design and describe the look an
 
 8.1 Notification screen to Product screen
 
-![image alt text](image_25.png)
+![image_25](https://user-images.githubusercontent.com/20372577/45932409-96fb5c80-bf73-11e8-8825-90bb0face366.png)
 
 Fig. 31 Notification + Product Screen Wireframes
 
 # 8.2 Product Review and Price Comparison Screens
 
-![image alt text](image_26.png)
+![image_26](https://user-images.githubusercontent.com/20372577/45932414-ada1b380-bf73-11e8-9806-05e3341c4706.png)
 
 Fig. 32 Product Review + Price Compare Wireframes
 
 # 8.3 Sign-in Screens
 
-![image alt text](image_27.png)
+![image_27](https://user-images.githubusercontent.com/20372577/45932425-cdd17280-bf73-11e8-809c-e3acddcfc5da.png)
 
 Fig. 33 Sign-in Wireframes
 
 # 8.4 Navbar - Drop Down Menu and Profile Settings
 
-![image alt text](image_28.png)
+![image_28](https://user-images.githubusercontent.com/20372577/45932439-ee013180-bf73-11e8-9dec-15d33520c64c.png)
 
 Fig. 34 Nav Menu + Profile Settings Wireframes
 
 # 8.5 Voucher and QR Code Screens 
 
-![image alt text](image_29.png)
+![image_29](https://user-images.githubusercontent.com/20372577/45932443-02452e80-bf74-11e8-8ea0-0ab6d44d5aca.png)
 
 Fig. 35 Voucher + QR Code Wireframes
 
@@ -1147,7 +1126,7 @@ Fig. 35 Voucher + QR Code Wireframes
 
 The following are a sample of high fidelity mock-ups illustrating what the PMA will look like. The numbers above the images correspond to the numbered wireframes in the previous section. 
 
-![image alt text](image_30.png)
+![image_30](https://user-images.githubusercontent.com/20372577/45932457-2ef94600-bf74-11e8-8b71-d84258475d43.png)
 
 Fig. 36 Voucher + QR Code Wireframes
 
@@ -1157,7 +1136,7 @@ Fig. 36 Voucher + QR Code Wireframes
 
 The schedule outlined below gives a proposed timeline for design and development, highlighting important milestones and deliverables. (NOTE:  Time created with Lucidcharts http://www.lucidchart.com/documents)  
 
-![image alt text](image_31.png)
+![image_31](https://user-images.githubusercontent.com/20372577/45932465-489a8d80-bf74-11e8-8f4a-964e1ac05ee4.png)
 
 Fig. 37 Design + Development Schedule
 
@@ -1237,21 +1216,21 @@ After deployment  - the developer will move on to the next user-story. A breakdo
 
 Product Review Sequence Diagram
 
-![image alt text](image_32.png)
+![image_32](https://user-images.githubusercontent.com/20372577/45932471-7089f100-bf74-11e8-8a32-6a977303b64c.png)
 
 Product Review Use Case
 
-![image alt text](image_33.png)
+![image_33](https://user-images.githubusercontent.com/20372577/45932473-85ff1b00-bf74-11e8-96fe-2769b8a2f411.png)
 
 **Appendix C**
 
 Price Comparison Sequence Diagram
 
-![image alt text](image_34.png)
+![image_34](https://user-images.githubusercontent.com/20372577/45932481-b34bc900-bf74-11e8-8e5e-55d7e2932dc4.png)
 
 Price Compare Use Case Diagram
 
-![image alt text](image_35.png)
+![image_35](https://user-images.githubusercontent.com/20372577/45932489-ceb6d400-bf74-11e8-8af6-b5ba6e2f4e00.png)
 
 **Appendix D**
 
