@@ -203,9 +203,13 @@ It is true that shoppers are increasingly moving toward their mobile devices for
 
 PMA intends to take a different approach by pushing Eddystone-URL browser notifications directly to the customer’s phone, giving the user exposure to the app without a need for installation. 
 
-![image_2](https://user-images.githubusercontent.com/20372577/45931990-eb034280-bf6d-11e8-90cb-5f3878ad01bc.png) 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45931990-eb034280-bf6d-11e8-90cb-5f3878ad01bc.png"> 
+</p>
 
+<p align="center">
 Fig. 7 Global consumer app usage
+</p>
 
 ### 3.2 Commercial  
 
@@ -265,9 +269,13 @@ This section will outline *what* technology will be used to develop the Proximit
 
 **Bluetooth Beacons**
 
-![image_3](https://user-images.githubusercontent.com/20372577/45932005-1f76fe80-bf6e-11e8-8519-85d637d37f0e.jpg)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932005-1f76fe80-bf6e-11e8-8519-85d637d37f0e.jpg">
+</p>
 
+<p align="center">
 Fig 8. Kontakt beacon
+</p>
 
 This project will utilize three Kontakt Bluetooth Low Energy (BLE) beacons. BLE beacons are essentially hardware transmitters that broadcast unique identifiers to nearby portable electronic devices. This technology enables smartphones, tablets and other devices to perform actions when in close proximity to a beacon. 
 
@@ -287,9 +295,13 @@ Why use React?
 
 The main purpose of React is to be fast, scalable and relatively easy to learn given prior knowledge of JavaScript ES6. As a student developer, it is my intention to broaden my horizons regarding front-end development frameworks. Having experience using Angular I wish to expand that knowledge base and use React for this project  in order to add another ‘bow to my string’ so to speak. (NOTE:  See Section 5 for a more detailed discussion on React.js. )  
 
-![image_4](https://user-images.githubusercontent.com/20372577/45932010-3d446380-bf6e-11e8-8db4-51bb5574dcbc.jpg)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932010-3d446380-bf6e-11e8-8db4-51bb5574dcbc.jpg">
+</p>
 
+<p align="center">
 Fig.9 Github stats: front-end frameworks
+</p>
 
 React certainly is a favourite with big business dealing with data heavy server-side rendering. Facebook, Instagram, Netflix and Yahoo all use React components. The figure above shows React’s popularity on Github in relation to other prominent front-end frameworks. Vue is another popular progressive framework for building user interfaces. It is similar in ways to React,  both use virtual DOM’s and both are solutions to the same problem. However, React fully embraces JavaScript and Vue does not. Using Vue templates creates scoping issues, whereas with React all the standard JavaScript scoping rules apply. (NOTE:  https://medium.com/@CalinLeafshade/why-i-chose-react-over-vue-3dd9a230b507) 
 
@@ -305,9 +317,13 @@ Benefits of using React include:
 
 Stack-overflow illustrates the rapid growth and decline of other web frameworks over the last few years in the graph below. 
 
-![image_5](https://user-images.githubusercontent.com/20372577/45932029-56e5ab00-bf6e-11e8-80d9-d5da209515db.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932029-56e5ab00-bf6e-11e8-80d9-d5da209515db.png">
+</p>
 
+<p align="center">
 Fig. 10 Web UI Frameworks 
+</p>
 
 **Firebase**
 
@@ -391,15 +407,17 @@ For this project an Agile SCRUM approach will be applied towards development and
 
 This section gives a high level overview of the PMA system and its interconnected components. Also discussed are the user states and the architectural design. 
 
-5.1 Systems Overview Diagram
+### 5.1 Systems Overview Diagram
 
 ![image_6](https://user-images.githubusercontent.com/20372577/45932038-7ed50e80-bf6e-11e8-9ee5-573431b68777.png)
 
+<p align="center>"
 Fig. 11 Systems Overview Diagram
+</p>
 
-**(1)**** **BLE - Eddystone formatted Bluetooth low energy beacon will send a push notification to mobile device web browser. User clicks on notification to be taken to the PMA.
+**(1)** BLE - Eddystone formatted Bluetooth low energy beacon will send a push notification to mobile device web browser. User clicks on notification to be taken to the PMA.
 
-**(2)**** **PMA - It is the intention of the developer to make this ReactJS web application as progressive as possible, meaning:
+**(2)** PMA - It is the intention of the developer to make this ReactJS web application as progressive as possible, meaning:
 
 * Works for all users regardless of browser choice
 
@@ -411,19 +429,19 @@ Fig. 11 Systems Overview Diagram
 
 * Secure - served via HTTPS to enhance security
 
-**(3)**** **Google NearBy API enables the beacon to be associated with the web app. 
+**(3)** Google NearBy API enables the beacon to be associated with the web app. 
 
-**(4)**** **The Voucherify API allows users to redeem digital vouchers. 
+**(4)** The Voucherify API allows users to redeem digital vouchers. 
 
-**(5) (6)**** **Webhose API enables users to review products online, along with a price comparison. 
+**(5)** **(6)** Webhose API enables users to review products online, along with a price comparison. 
 
-**(7)**** **The app will be deployed and persistence maintained using Google’s Firebase platform. 
+**(7)** The app will be deployed and persistence maintained using Google’s Firebase platform. 
 
   
 
-**PLEASE NOTE: **The integration of the above technologies (1-7) will be discussed at greater length in the next section Component Design.  
+**PLEASE NOTE:** The integration of the above technologies (1-7) will be discussed at greater length in the next section Component Design.  
 
-5.2 User States
+### 5.2 User States
 
 Two user states exist for the PMA
 
@@ -451,27 +469,39 @@ Unregistered users will have limited access to PMA functionality, which includes
 
 Below a flow chart illustrates the steps a user takes using the PMA - followed by a sequence diagram outlining the authentication process:
 
-5.3 Flow Chart
+### 5.3 Flow Chart
 
-![image_7](https://user-images.githubusercontent.com/20372577/45932110-9eb90200-bf6f-11e8-8a09-8332a8f989d5.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932110-9eb90200-bf6f-11e8-8a09-8332a8f989d5.png">
+</p>
 
+<p align="center">
 Fig. 12 User Flow Chart
+</p>
 
-# 5.4 Sequence Diagram: User Authentication 
+### 5.4 Sequence Diagram: User Authentication 
 
-![image_8](https://user-images.githubusercontent.com/20372577/45932121-b6908600-bf6f-11e8-877f-52ecebf0cb46.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932121-b6908600-bf6f-11e8-877f-52ecebf0cb46.png">
+</p>
 
+<p align="center">
 Fig. 13 User Authentication Sequence Diagram
+</p>
 
-5.5 Architectural Design
+### 5.5 Architectural Design
 
-Flux
+**Flux**
 
 Flux is an architecture developed by Facebook as a solution to problems encountered using the traditional MVC design pattern. As the PMA will use React.js to render the front-end presentation layer, Flux will be employed to complement React by using a unidirectional data flow design pattern. 
 
-![image_9](https://user-images.githubusercontent.com/20372577/45932209-e2603b80-bf70-11e8-8e74-d02b5cf927a1.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932209-e2603b80-bf70-11e8-8e74-d02b5cf927a1.png">
+</p>
 
+<p align="center">
 Fig. 14 User Authentication Sequence
+</p>
 
 * Actions - are methods that pass data to the Dispatcher
 
@@ -489,7 +519,7 @@ This section gives a detailed account of all the technologies that will be used 
 
 Fig. 15 Component Overview Diagram
 
-6.1 Bluetooth Low Energy Beacon (BLE)
+### 6.1 Bluetooth Low Energy Beacon (BLE)
 
 How will beacons work with the PMA?
 
@@ -507,9 +537,13 @@ The Eddystone protocol can transmit 3 different frame-types:
 
 * Eddystone-TML (Telemetry: data from sensors)
 
-![image_11](https://user-images.githubusercontent.com/20372577/45932217-14719d80-bf71-11e8-838a-274db1f39f36.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932217-14719d80-bf71-11e8-838a-274db1f39f36.png">
+</p>
 
+<p align="center">
 Fig. 16 User Authentication Sequence
+</p>
 
 Important for this project is the Eddystone-URL which allows for a specific application URL to be pushed to a user’s mobile device, in this case our PMA URL. 
 
@@ -523,7 +557,7 @@ Eddystone is a cross-platform protocol which means it not only works well with i
 
 iBeacon does not offer the same functionality as it only transmits a UID. This means iBeacon requires an installed app to receive, process and/or track beacons. (NOTE:  https://kontakt.io/blog/extensive-guide-to-bluetooth-beacons/)  
 
-6.2 Google NearBy API
+### 6.2 Google NearBy API
 
 Nearby Notifications allows the PMA to be associated with a BLE beacon. It provides the ability to create contextual notifications from nearby Bluetooth technology - even with no app installed.
 
@@ -531,7 +565,7 @@ How will NearBy work?
 
 Nearby uses low-power Bluetooth to detect broadcasts around a mobile device. Users in the proximity of a bluetooth beacon will see a message pop-up in the notifications section of Chrome or whatever NearBy ready browser they are using. Contained in the message will be a link to the PMA. 
 
-6.3 PMA Architecture Overview
+### 6.3 PMA Architecture Overview
 
 ![image_13](https://user-images.githubusercontent.com/20372577/45932288-d163fa00-bf71-11e8-86d4-d0f023267d6d.png)
 
@@ -567,7 +601,7 @@ Fig. 20 Server Side Framework
 
 Fig. 20 above shows the integration of components within the PMA. React-router is the standard routing library for React. It will help keep the PMA UI in sync with other application components. The stores are containers for the logic states to be used by the application dispatcher. 
 
-6.4 Voucherify API
+### 6.4 Voucherify API
 
 The diagrams below illustrate the voucher redemption process in UML format. 
 
@@ -630,18 +664,18 @@ Common voucher methods are listed below. These methods will handle the majority 
 
 <table>
   <tr>
-    <td>client.vouchers.create(voucher)
-client.vouchers.get(code)
-client.vouchers.update(voucher)
-client.vouchers.delete(code)
-client.vouchers.list(params)
-client.vouchers.enable(code)
-client.vouchers.disable(code)</td>
+    <td>`client.vouchers.create(voucher)`
+`client.vouchers.get(code)`
+`client.vouchers.update(voucher)`
+`client.vouchers.delete(code)`
+`client.vouchers.list(params)`
+`client.vouchers.enable(code)`
+`client.vouchers.disable(code)`</td>
   </tr>
 </table>
 
 
-6.5 Webhose API
+### 6.5 Webhose API
 
 Technical Implementation 
 
@@ -650,9 +684,9 @@ See use case & sequence diagrams for product review and price compare in appendi
 
 <table>
   <tr>
-    <td>var webhoseio = require('webhoseio');
+    <td>`var webhoseio = require('webhoseio');`
 
-var client = webhoseio.config({token: 'YOUR_API_KEY'});
+`var client = webhoseio.config({token: 'YOUR_API_KEY'});`
 </td>
   </tr>
 </table>
@@ -664,7 +698,7 @@ There are two primary API endpoints required for the PMA:
 
 2. productFilter - gives access to the eCommerce price comparison API (NOTE:  For an example of an endpoint returning JSON - see appendix D)
 
-6.6 Google Firebase 
+### 6.6 Google Firebase 
 
 The PMA will be hosted and deployed on Google’s Firebase servers which will add a layer of persistence to our application. In other words, Firebase will be used to handle all of our data in terms of:
 
@@ -680,7 +714,7 @@ Before integrating the PMA with Firebase, it is necessary to register and obtain
 
 <table>
   <tr>
-    <td>var firebase = require("firebase");</td>
+    <td>`var firebase = require("firebase");`</td>
   </tr>
 </table>
 
@@ -693,10 +727,10 @@ The PMA can now use multiple Firebase services. Each service can be accessed as 
 
 <table>
   <tr>
-    <td>firebase.storage() - Cloud Storage
-firebase.auth() - Authentication
-firebase.database() - Realtime Database
-firebase.firestore() - Cloud Firestore</td>
+    <td>`firebase.storage() - Cloud Storage`
+`firebase.auth() - Authentication`
+`firebase.database() - Realtime Database`
+`firebase.firestore() - Cloud Firestore`</td>
   </tr>
 </table>
 
@@ -707,7 +741,7 @@ In terms of storage, PMA data will be stored in Google Cloud Storage buckets. Ea
 
 <table>
   <tr>
-    <td>var storage = firebase.storage();</td>
+    <td>`var storage = firebase.storage();`</td>
   </tr>
 </table>
 
@@ -718,8 +752,8 @@ Firebase Realtime Database is where the Cloud Storage buckets are hosted. It is 
 
 <table>
   <tr>
-    <td>// Get a reference to the database service
-var database = firebase.database();</td>
+    <td>`// Get a reference to the database service`
+`var database = firebase.database();`</td>
   </tr>
 </table>
 
@@ -740,7 +774,7 @@ Firebase will also be used as a hosting platform for the PMA. In order to deploy
 
 <table>
   <tr>
-    <td>$ install -g firebase-tools</td>
+    <td>`$ install -g firebase-tools`</td>
   </tr>
 </table>
 
@@ -749,7 +783,7 @@ From the PMA base folder execute the following code to initialise the applicatio
 
 <table>
   <tr>
-    <td>$ firebase init</td>
+    <td>`$ firebase init`</td>
   </tr>
 </table>
 
@@ -758,7 +792,7 @@ To deploy the PMA we simply run:
 
 <table>
   <tr>
-    <td>$ firebase deploy</td>
+    <td>`$ firebase deploy`</td>
   </tr>
 </table>
 
@@ -772,7 +806,7 @@ Our app will be deployed to the following domain, or something similar:
 </table>
 
 
-6.7 Google Analytics
+### 6.7 Google Analytics
 
 To use Google Analytics it is first necessary to create an account and register with Google. For analytics and web-tracking the PMA will use the analytics.js library. This is a JavaScript library for tracking user interactions with the PMA. 
 
@@ -780,16 +814,16 @@ The JavaScript tracking snippet consists of the following code and must be inser
 
 <table>
   <tr>
-    <td><!-- Google Analytics -->
-<script>
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-XXXXX-Y', 'auto');
-ga('send', 'pageview');
-</script>
-<!-- End Google Analytics --></td>
+    <td>`<!-- Google Analytics -->`
+`<script>`
+`(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){`
+`(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),`
+`m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)`
+`})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');`
+`ga('create', 'UA-XXXXX-Y', 'auto');`
+`ga('send', 'pageview');`
+`</script>`
+`<!-- End Google Analytics -->`</td>
   </tr>
 </table>
 
@@ -800,7 +834,7 @@ The code above will collect user data and send it back to the PMA Google Account
 
 This section outlines the data types, objects and structures required to handle the PMA’s data storage needs. Also shown is a class diagram, highlighting entity relationships along with a list of object schemas.
 
-# 7. 1 Data Type Tables
+### 7. 1 Data Type Tables
 
 *Beacon_Object*
 
@@ -1056,13 +1090,17 @@ This section outlines the data types, objects and structures required to handle 
 
 Fig. 24 Data Type Table
 
-# 7.2 Class Diagram and Entity Relationship
+### 7.2 Class Diagram and Entity Relationship
 
-![image_19](https://user-images.githubusercontent.com/20372577/45932370-f5740b00-bf72-11e8-9fb9-9b8940f1b0f2.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20372577/45932370-f5740b00-bf72-11e8-9fb9-9b8940f1b0f2.png">
+</p>
 
+<p align="center">
 Fig. 25 Class Diagram + Entity Relationship
+</p>
 
-# 7.3 Object Schemas
+### 7.3 Object Schemas
 
 The following are a list of schemas that define the structure of the objects to be used by the PMA:
 
@@ -1100,59 +1138,73 @@ Fig. 30 User Schema
 
 This section will illustrate the human interface design and describe the look and feel of the application from the user’s perspective through the use of wireframes and high fidelity mock-ups. (NOTE:  All wireframes were created with Balsamiq & Mock-ups with Lucidcharts ) 
 
-8.1 Notification screen to Product screen
+### 8.1 Notification screen to Product screen
 
 ![image_25](https://user-images.githubusercontent.com/20372577/45932409-96fb5c80-bf73-11e8-8825-90bb0face366.png)
 
+<p align="center">
 Fig. 31 Notification + Product Screen Wireframes
+</p>
 
-# 8.2 Product Review and Price Comparison Screens
+### 8.2 Product Review and Price Comparison Screens
 
 ![image_26](https://user-images.githubusercontent.com/20372577/45932414-ada1b380-bf73-11e8-9806-05e3341c4706.png)
 
+<p align="center">
 Fig. 32 Product Review + Price Compare Wireframes
+</p>
 
-# 8.3 Sign-in Screens
+### 8.3 Sign-in Screens
 
 ![image_27](https://user-images.githubusercontent.com/20372577/45932425-cdd17280-bf73-11e8-809c-e3acddcfc5da.png)
 
+<p align="center">
 Fig. 33 Sign-in Wireframes
+</p>
 
-# 8.4 Navbar - Drop Down Menu and Profile Settings
+### 8.4 Navbar - Drop Down Menu and Profile Settings
 
 ![image_28](https://user-images.githubusercontent.com/20372577/45932439-ee013180-bf73-11e8-9dec-15d33520c64c.png)
 
+<p align="center">
 Fig. 34 Nav Menu + Profile Settings Wireframes
+</p>
 
-# 8.5 Voucher and QR Code Screens 
+### 8.5 Voucher and QR Code Screens 
 
 ![image_29](https://user-images.githubusercontent.com/20372577/45932443-02452e80-bf74-11e8-8ea0-0ab6d44d5aca.png)
 
+<p align="center">
 Fig. 35 Voucher + QR Code Wireframes
+</p>
 
-# 8.6 Mock-ups 
+### 8.6 Mock-ups 
 
 The following are a sample of high fidelity mock-ups illustrating what the PMA will look like. The numbers above the images correspond to the numbered wireframes in the previous section. 
 
 ![image_30](https://user-images.githubusercontent.com/20372577/45932457-2ef94600-bf74-11e8-8b71-d84258475d43.png)
 
+<p align="center">
 Fig. 36 Voucher + QR Code Wireframes
+</p>
 
 # 9. Schedule 
 
-# 9.1 Design and Development Schedule  
+### 9.1 Design and Development Schedule  
 
 The schedule outlined below gives a proposed timeline for design and development, highlighting important milestones and deliverables. (NOTE:  Time created with Lucidcharts http://www.lucidchart.com/documents)  
 
 ![image_31](https://user-images.githubusercontent.com/20372577/45932465-489a8d80-bf74-11e8-8f4a-964e1ac05ee4.png)
 
+<p align="center">
 Fig. 37 Design + Development Schedule
+</p>
 
 # References 
 
 https://www.unacast.com/post/proximity-marketing-what-how-why
 
- https://www.shopify.com/retail/the-ultimate-guide-to-using-beacon-technology-for-retail-stores
+https://www.shopify.com/retail/the-ultimate-guide-to-using-beacon-technology-for-retail-stores
 
 Domes, Scott ‘*Insider Guide to Progressive Web Apps’*, Web Designer, issue 266  p. 67 
 
@@ -1160,9 +1212,9 @@ https://www.oreilly.com/ideas/5-web-trends-for-2017
 
 http://uk.businessinsider.com/shopping-app-usage-is-rising-but-retailers-still-have-a-glaring-problem-2016-6?r=US&IR=T
 
- https://www.onyxbeacon.com/7-major-trends-for-ble-beacons-in-2016/
+https://www.onyxbeacon.com/7-major-trends-for-ble-beacons-in-2016/
 
- https://medium.com/@CalinLeafshade/why-i-chose-react-over-vue-3dd9a230b507
+https://medium.com/@CalinLeafshade/why-i-chose-react-over-vue-3dd9a230b507
 
 https://docs.webhose.io/docs/ecommerce-product-data-api
 
@@ -1170,7 +1222,7 @@ https://cloud.google.com/appengine/docs/standard/python/google-analytics
 
 https://developers.google.com/analytics/devguides/collection/analyticsjs/how-analyticsjs-works
 
- https://kontakt.io/blog/extensive-guide-to-bluetooth-beacons/
+https://kontakt.io/blog/extensive-guide-to-bluetooth-beacons/
 
 http://www.voucherify.io
 
@@ -1186,7 +1238,7 @@ http://www.mybalsamiq.com/
 
 # Appendices
 
-**Appendix A**
+### **Appendix A**
 
 Methodology Alternatives
 
@@ -1220,7 +1272,7 @@ User-stories will be created to capture user needs and goals. User-stories are d
 
 After deployment  - the developer will move on to the next user-story. A breakdown of the development schedule can be found later in the Scheduling section. 
 
-**Appendix B**
+### **Appendix B**
 
 Product Review Sequence Diagram
 
@@ -1230,7 +1282,7 @@ Product Review Use Case
 
 ![image_33](https://user-images.githubusercontent.com/20372577/45932473-85ff1b00-bf74-11e8-96fe-2769b8a2f411.png)
 
-**Appendix C**
+### **Appendix C**
 
 Price Comparison Sequence Diagram
 
@@ -1240,28 +1292,28 @@ Price Compare Use Case Diagram
 
 ![image_35](https://user-images.githubusercontent.com/20372577/45932489-ceb6d400-bf74-11e8-8af6-b5ba6e2f4e00.png)
 
-**Appendix D**
+### **Appendix D**
 
 For example: searching reviews on amazon.com would look something like the code snippet below - which would return a JSON object:  **REF: **www.webhose.io
 
 <table>
   <tr>
-    <td>const webhoseio = require('webhoseio');
+    <td>`const webhoseio = require('webhoseio');`
 
-    const client = webhoseio.config({token: '485b74f2-1b38-4a80-9fb3-19819afae4e2'});
-    const query_params = {
-	"q": "site:amazon.com",
-	"sort": "crawled"
-    }
-    client.query('reviewFilter', query_params)
-    .then(output => {
-        console.log(output['posts'][0]['text']); // Print the text of the first post
-        console.log(output['posts'][0]['published']); // Print the text of the first post publication date});</td>
+    `const client = webhoseio.config({token: '485b74f2-1b38-4a80-9fb3-19819afae4e2'});`
+    `const query_params = {`
+	`"q": "site:amazon.com",`
+	`"sort": "crawled"`
+    `}`
+    `client.query('reviewFilter', query_params)`
+    `.then(output => {`
+        `console.log(output['posts'][0]['text']); // Print the text of the first post`
+        `console.log(output['posts'][0]['published']); // Print the text of the first post publication date});`</td>
   </tr>
 </table>
 
 
-**Appendix E**
+### **Appendix E**
 
 **REF: **https://firebase.google.com
 
@@ -1269,46 +1321,46 @@ Configure API key
 
 <table>
   <tr>
-    <td>// Initialize Firebase
-var config = {
-  apiKey: "<API_KEY>",
-  authDomain: "<PROJECT_ID>.firebaseapp.com",
-  databaseURL: "https://<DATABASE_NAME>.firebaseio.com",
-  storageBucket: "<BUCKET>.appspot.com",
-};
-firebase.initializeApp(config);
+    <td>`// Initialize Firebase`
+`var config = {`
+  `apiKey: "<API_KEY>",`
+  `authDomain: "<PROJECT_ID>.firebaseapp.com",`
+  `databaseURL: "https://<DATABASE_NAME>.firebaseio.com",`
+  `storageBucket: "<BUCKET>.appspot.com",`
+`};`
+`firebase.initializeApp(config);`
 </td>
   </tr>
 </table>
 
 
-**Appendix F**
+### **Appendix F**
 
 Read and write operations (sample code)
 
 <table>
   <tr>
-    <td>// Write Product Data
-function writeProductData(productId, brand, type, description, price) {
-  firebase.database().ref('products/' + productId).set({
-    prod_brand: brand,
-    prod_type: type,
-    prod_desc : description,
-    Prod_price: price
-  });
-}</td>
+    <td>`// Write Product Data`
+`function writeProductData(productId, brand, type, description, price) {`
+  `firebase.database().ref('products/' + productId).set({`
+    `prod_brand: brand,`
+    `prod_type: type,`
+    `prod_desc : description,`
+    `Prod_price: price`
+  `});`
+`}`</td>
   </tr>
 </table>
 
 
 <table>
   <tr>
-    <td>// Read one Product
-var productId = firebase.auth().currentProduct.uid;
-return firebase.database().ref('/products/' + productId).once('value').then(function(snapshot) {
-  var prod_brand = (snapshot.val() && snapshot.val().currentProduct);
-  // ...
-});</td>
+    <td>`// Read one Product`
+`var productId = firebase.auth().currentProduct.uid;`
+`return firebase.database().ref('/products/' + productId).once('value').then(function(snapshot) {`
+  `var prod_brand = (snapshot.val() && snapshot.val().currentProduct);`
+  `// ...`
+`});`</td>
   </tr>
 </table>
 
