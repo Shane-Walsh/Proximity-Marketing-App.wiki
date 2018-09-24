@@ -4,7 +4,7 @@
 
 BSc (HONS) in Software Systems Development - Final Year Project  
 
-<img src="https://user-images.githubusercontent.com/20372577/45931878-26047680-bf6c-11e8-90a3-634087b507cf.jpg" height="700" width="1000"> 
+<img src="https://user-images.githubusercontent.com/20372577/45931878-26047680-bf6c-11e8-90a3-634087b507cf.jpg"> 
 
 [[TOC]]
 
@@ -67,7 +67,7 @@ While visiting Amsterdam, I was very interested to find out the efforts made by 
 The following table outlines the intended feature set of the PMA. 
 
 **Feature Set Table**
-<p align="center">
+
 <table>
   <tr>
     <td>REF</td>
@@ -95,9 +95,9 @@ The following table outlines the intended feature set of the PMA.
     <td>Collect user data for brand owners</td>
   </tr>
 </table>
-</p>
 
 Fig 2. Feature Set Table
+
 
 ### 2.4 Target Audience 
 
@@ -109,7 +109,7 @@ The target audience for this application are retail customers that like to make 
 
 <table>
   <tr>
-    <td> </td>
+    <td> <img src="https://user-images.githubusercontent.com/20372577/45949653-7fb08380-bff4-11e8-9503-b9774454d962.jpg" height="300" width="300"></td>
     <td>  Name:       Carolyn Chappell
 Age:           52
 Location:  Toulon, France
@@ -121,14 +121,15 @@ Work Life: Assistant Producer for French TV production company.  	</td>
   </tr>
 </table>
 
-
+<p align="center">
 Fig 3. Persona 1
+</p>
 
 **Persona 2:**
 
 <table>
   <tr>
-    <td> </td>
+    <td> <img src="https://user-images.githubusercontent.com/20372577/45949851-4fb5b000-bff5-11e8-9ef2-70754a02b8dd.jpg" height="300" width="300"></td>
     <td> Name: 	  Dr. Noah Andrews
  Age:     	  38
  Location:        UK 
@@ -140,14 +141,15 @@ Fig 3. Persona 1
   </tr>
 </table>
 
-
+<p align="center">
 Fig 4. Persona 2
+</p>
 
 **Persona 3:**
 
 <table>
   <tr>
-    <td> </td>
+    <td> <img src="https://user-images.githubusercontent.com/20372577/45949964-a7ecb200-bff5-11e8-8fa7-81b5aa7ea663.jpg" height="300" width="300"></td>
     <td> Name:        Eleanor Marsi 
 Age:            22
 Location:    Canada
@@ -159,14 +161,15 @@ Work Life: Medical Student</td>
   </tr>
 </table>
 
-
+<p align="center">
 Fig 5. Persona 3
+</p>
 
 **Persona 4:**
 
 <table>
   <tr>
-    <td> </td>
+    <td> <img src="https://user-images.githubusercontent.com/20372577/45950073-26e1ea80-bff6-11e8-8e5a-1e820e1553cf.jpg" height="300" width="300"></td>
     <td>Name:        Teddy Lawlor 
 Age:           46
 Location:   Ireland
@@ -178,8 +181,9 @@ Work Life: Construction </td>
   </tr>
 </table>
 
-
+<p align="center">
 Fig 6. Persona 4
+</p>
 
 # 3. Feasibility 
 
