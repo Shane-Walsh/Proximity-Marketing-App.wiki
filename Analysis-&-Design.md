@@ -6,7 +6,6 @@ BSc (HONS) in Software Systems Development - Final Year Project
 
 <img src="https://user-images.githubusercontent.com/20372577/45931878-26047680-bf6c-11e8-90a3-634087b507cf.jpg"> 
 
-[[TOC]]
 
 # 1. Introduction 
 
